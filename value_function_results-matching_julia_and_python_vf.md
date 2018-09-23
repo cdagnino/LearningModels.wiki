@@ -22,7 +22,11 @@ fig, ax = plt.subplots(1, 1)
 ax.plot(np.linspace(0, 1, num=11), valuef_values)
 ```
 
-And the plot goes downwards from 17 to a bit below 15. [See here](https://github.com/cdagnino/LearningModels/blob/67c5fe3a054f94875a8b05790a135bf0090da3af/Notebooks/analyzing_VFI_results.ipynb)
+And the plot goes downwards from 17 to a bit below 15. 
+
+[[images/python_vfi.png]]
+
+[See here for the code details](https://github.com/cdagnino/LearningModels/blob/67c5fe3a054f94875a8b05790a135bf0090da3af/Notebooks/analyzing_VFI_results.ipynb)
 
 ### Julia
 
@@ -45,5 +49,6 @@ plot(0:0.1:1, valuef_values, size=(1200, 1000))
 
 And, again, the plot goes from 17 to around 15.
 
-[See here](https://github.com/cdagnino/LearningModels/blob/67c5fe3a054f94875a8b05790a135bf0090da3af/Notebooks/aguirregabiria_julia.ipynb)
+[[images/julia_vf.png]]
 
+[See here for the code details](https://github.com/cdagnino/LearningModels/blob/67c5fe3a054f94875a8b05790a135bf0090da3af/Notebooks/aguirregabiria_julia.ipynb)
